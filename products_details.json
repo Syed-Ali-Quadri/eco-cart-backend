@@ -1,0 +1,1145 @@
+[{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbbb"
+  },
+  "Barcode": {
+    "$numberLong": "8901499011367"
+  },
+  " Name of The product": "Chocos Small",
+  "MRP": 70,
+  "QTY": 21,
+  "Ex Date": "25-10-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbbc"
+  },
+  "Barcode": {
+    "$numberLong": "8901058003079"
+  },
+  " Name of The product": "Maggi Pazzta Cheesy Tomato Twist",
+  "MRP": 35,
+  "QTY": 2,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbbd"
+  },
+  "Barcode": {
+    "$numberLong": "8901058006025"
+  },
+  " Name of The product": "Maggi masala noodles",
+  "MRP": 50,
+  "QTY": 25,
+  "Ex Date": "01-10-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbbe"
+  },
+  "Barcode": {
+    "$numberLong": "8901058003727"
+  },
+  " Name of The product": "Maggi non-veg chicken",
+  "MRP": 60,
+  "QTY": 1,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbbf"
+  },
+  "Barcode": {
+    "$numberLong": "46222026485"
+  },
+  " Name of The product": "Bourn vita 5 Star",
+  "MRP": 290,
+  "QTY": 4,
+  "Ex Date": "07-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbc0"
+  },
+  "Barcode": {
+    "$numberLong": "462120202446"
+  },
+  " Name of The product": "Bournvita Strength",
+  "MRP": 261,
+  "QTY": 6,
+  "Ex Date": "01-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbc1"
+  },
+  "Barcode": {
+    "$numberLong": "76222026508"
+  },
+  " Name of The product": "Bournvita Strength everyday",
+  "MRP": 404,
+  "QTY": 4,
+  "Ex Date": "07-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbc2"
+  },
+  "Barcode": {
+    "$numberLong": "8901059006448"
+  },
+  " Name of The product": "Maggi chicken noodles",
+  "MRP": 20,
+  "QTY": 50,
+  "Ex Date": "05-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbc3"
+  },
+  "Barcode": {
+    "$numberLong": "8901088129848"
+  },
+  " Name of The product": "Saffola masala oats",
+  "MRP": 235,
+  "QTY": 3,
+  "Ex Date": "04-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbc4"
+  },
+  "Barcode": {
+    "$numberLong": "8904089925327"
+  },
+  " Name of The product": "Heritage coffee",
+  "MRP": 375,
+  "QTY": 3,
+  "Ex Date": "26-10-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbc5"
+  },
+  "Barcode": {
+    "$numberLong": "8954826165875"
+  },
+  " Name of The product": "Wagh Bakri Green Tea",
+  "MRP": 220,
+  "QTY": 3,
+  "Ex Date": "01-09-2024"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbc6"
+  },
+  "Barcode": {
+    "$numberLong": "8901030882548"
+  },
+  " Name of The product": "Red Label Natural care",
+  "MRP": 65,
+  "QTY": 9,
+  "Ex Date": "24-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbc7"
+  },
+  "Barcode": {
+    "$numberLong": "8904042308013"
+  },
+  " Name of The product": "Blue Bird Citric Acid",
+  "MRP": 36,
+  "QTY": 4,
+  "Ex Date": "06-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbc8"
+  },
+  "Barcode": {
+    "$numberLong": "8901774001953"
+  },
+  " Name of The product": "Badshah Ginger Powder",
+  "MRP": 47,
+  "QTY": 2,
+  "Ex Date": "21-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbc9"
+  },
+  "Barcode": {
+    "$numberLong": "8901030962202"
+  },
+  " Name of The product": "LIPTON Green Tea",
+  "MRP": 20,
+  "QTY": 1,
+  "Ex Date": "23-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbca"
+  },
+  "Barcode": {
+    "$numberLong": "7622202315171"
+  },
+  " Name of The product": "Cadbury 5 Star",
+  "MRP": 20,
+  "QTY": 38,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbcb"
+  },
+  "Barcode": {
+    "$numberLong": "8906003650186"
+  },
+  " Name of The product": "Swastik Turmeric Powder",
+  "MRP": 208,
+  "QTY": 18,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbcc"
+  },
+  "Barcode": {
+    "$numberLong": "8906003650094"
+  },
+  " Name of The product": "Swastik Chilli powder",
+  "MRP": 211,
+  "QTY": 16,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbcd"
+  },
+  "Barcode": {
+    "$numberLong": "4987176128096"
+  },
+  " Name of The product": "Ambi pur Sandal",
+  "MRP": 299,
+  "QTY": 1,
+  "Ex Date": "14-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbce"
+  },
+  "Barcode": {
+    "$numberLong": "4987176128072"
+  },
+  " Name of The product": "Ambi pur Jasmine",
+  "MRP": 299,
+  "QTY": 1,
+  "Ex Date": "27-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbcf"
+  },
+  "Barcode": {
+    "$numberLong": "4987176128089"
+  },
+  " Name of The product": "Ambi pur Sweet",
+  "MRP": 299,
+  "QTY": 1,
+  "Ex Date": "10-10-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbd0"
+  },
+  "Barcode": {
+    "$numberLong": "8927681605763"
+  },
+  " Name of The product": "IKI Fresh lime",
+  "MRP": 160,
+  "QTY": 3,
+  "Ex Date": "01-05-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbd1"
+  },
+  "Barcode": {
+    "$numberLong": "8927681609884"
+  },
+  " Name of The product": "IKI Sandal",
+  "MRP": 180,
+  "QTY": 2,
+  "Ex Date": "01-12-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbd2"
+  },
+  "Barcode": {
+    "$numberLong": "8901030890765"
+  },
+  " Name of The product": "Vaseline Aloe Fresh",
+  "MRP": 435,
+  "QTY": 8,
+  "Ex Date": "01-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbd3"
+  },
+  "Barcode": {
+    "$numberLong": "8901030819995"
+  },
+  " Name of The product": "Vaseline Bright",
+  "MRP": 460,
+  "QTY": 8,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbd4"
+  },
+  "Barcode": {
+    "$numberLong": "8901030752803"
+  },
+  " Name of The product": "Vaseline Green Tea",
+  "MRP": 449,
+  "QTY": 6,
+  "Ex Date": "01-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbd5"
+  },
+  "Barcode": {
+    "$numberLong": "8901030752810"
+  },
+  " Name of The product": "Vaseline Lavender",
+  "MRP": 449,
+  "QTY": 5,
+  "Ex Date": "01-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbd6"
+  },
+  "Barcode": {
+    "$numberLong": "8901030890772"
+  },
+  " Name of The product": "Vaseline Bright",
+  "MRP": 435,
+  "QTY": 7,
+  "Ex Date": "01-05-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbd7"
+  },
+  "Barcode": {
+    "$numberLong": "8901030912351"
+  },
+  " Name of The product": "Vaseline Cocoa",
+  "MRP": 435,
+  "QTY": 4,
+  "Ex Date": "01-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbd8"
+  },
+  "Barcode": {
+    "$numberLong": "8901030814778"
+  },
+  " Name of The product": "Vaseline Derma care",
+  "MRP": 449,
+  "QTY": 7,
+  "Ex Date": "01-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbd9"
+  },
+  "Barcode": {
+    "$numberLong": "8901030818851"
+  },
+  " Name of The product": "Vaseline Deep",
+  "MRP": 335,
+  "QTY": 8,
+  "Ex Date": "01-04-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbda"
+  },
+  "Barcode": {
+    "$numberLong": "8901030258352"
+  },
+  " Name of The product": "Ponds Rose",
+  "MRP": 330,
+  "QTY": 2,
+  "Ex Date": "01-06-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbdb"
+  },
+  "Barcode": {
+    "$numberLong": "8901030827178"
+  },
+  " Name of The product": "Vaseline Bright",
+  "MRP": 225,
+  "QTY": 2,
+  "Ex Date": "01-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbdc"
+  },
+  "Barcode": {
+    "$numberLong": "8901030826062"
+  },
+  " Name of The product": "Vaseline Complete",
+  "MRP": 275,
+  "QTY": 5,
+  "Ex Date": "01-05-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbdd"
+  },
+  "Barcode": {
+    "$numberLong": "8901030829062"
+  },
+  " Name of The product": "Men's Fair & Lovely",
+  "MRP": 175,
+  "QTY": 3,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbde"
+  },
+  "Barcode": {
+    "$numberLong": "8901030821523"
+  },
+  " Name of The product": "Fair & Lovely Mul",
+  "MRP": 122,
+  "QTY": 4,
+  "Ex Date": "01-12-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbdf"
+  },
+  "Barcode": {
+    "$numberLong": "8901030873485"
+  },
+  " Name of The product": "Fair & Lovely Ayurveda",
+  "MRP": 154,
+  "QTY": 17,
+  "Ex Date": "01-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbe0"
+  },
+  "Barcode": {
+    "$numberLong": "89010132060"
+  },
+  " Name of The product": "Listerine Original",
+  "MRP": 165,
+  "QTY": 4,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbe1"
+  },
+  "Barcode": {
+    "$numberLong": "8901314677509"
+  },
+  " Name of The product": "Colgate Max Fresh",
+  "MRP": 55,
+  "QTY": 1,
+  "Ex Date": "01-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbe2"
+  },
+  "Barcode": {
+    "$numberLong": "89029790268"
+  },
+  " Name of The product": "Meera Anti-Dandruff Shampoo",
+  "MRP": 675,
+  "QTY": 1,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbe3"
+  },
+  "Barcode": {
+    "$numberLong": "8901248257411"
+  },
+  " Name of The product": "Emami 7 Oils in One",
+  "MRP": 195,
+  "QTY": 2,
+  "Ex Date": "01-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbe4"
+  },
+  "Barcode": {
+    "$numberLong": "8901248257458"
+  },
+  " Name of The product": "Emami 7 Oils in One",
+  "MRP": 305,
+  "QTY": 1,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbe5"
+  },
+  "Barcode": {
+    "$numberLong": "8902979023122"
+  },
+  " Name of The product": "Meera Anti-Dandruff Shampoo",
+  "MRP": 89,
+  "QTY": 1,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbe6"
+  },
+  "Barcode": {
+    "$numberLong": "8901314502049"
+  },
+  " Name of The product": "Palmolive Aroma Morning Tonic",
+  "MRP": 299,
+  "QTY": 1,
+  "Ex Date": "01-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbe7"
+  },
+  "Barcode": {
+    "$numberLong": "49897646646"
+  },
+  " Name of The product": "Vicks Baby Rub",
+  "MRP": 60,
+  "QTY": 3,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbe8"
+  },
+  "Barcode": {
+    "$numberLong": "49897616640"
+  },
+  " Name of The product": "Vicks Baby Rub",
+  "MRP": 115,
+  "QTY": 3,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbe9"
+  },
+  "Barcode": {
+    "$numberLong": "49897688207"
+  },
+  " Name of The product": "Vicks Vapor Rub",
+  "MRP": 95,
+  "QTY": 3,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbea"
+  },
+  "Barcode": {
+    "$numberLong": "8901022019715"
+  },
+  " Name of The product": "Good Knight",
+  "MRP": 105,
+  "QTY": 13,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbeb"
+  },
+  "Barcode": {
+    "$numberLong": "890022719715"
+  },
+  " Name of The product": "Good Knight",
+  "MRP": 107,
+  "QTY": 3,
+  "Ex Date": "01-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbec"
+  },
+  "Barcode": {
+    "$numberLong": "8901803001503"
+  },
+  " Name of The product": "Himalaya Back Pain",
+  "MRP": 100,
+  "QTY": 1,
+  "Ex Date": "01-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbed"
+  },
+  "Barcode": {
+    "$numberLong": "8904291201543"
+  },
+  " Name of The product": "Baygon maxi",
+  "MRP": 225,
+  "QTY": 3,
+  "Ex Date": "01-01-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbee"
+  },
+  "Barcode": {
+    "$numberLong": "8901157025217"
+  },
+  " Name of The product": "Hit",
+  "MRP": 225,
+  "QTY": 1,
+  "Ex Date": "01-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbef"
+  },
+  "Barcode": {
+    "$numberLong": "890030829062"
+  },
+  " Name of The product": "Fair & Lovely Glow & Cool",
+  "MRP": 175,
+  "QTY": 3,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbf0"
+  },
+  "Barcode": {
+    "$numberLong": "890174031250"
+  },
+  " Name of The product": "Sprite Can lemon lime",
+  "MRP": 40,
+  "QTY": 7,
+  "Ex Date": "28-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbf1"
+  },
+  "Barcode": {
+    "$numberLong": "8904083309109"
+  },
+  " Name of The product": "Milky mist lassi rose",
+  "MRP": 35,
+  "QTY": 25,
+  "Ex Date": "11-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbf2"
+  },
+  "Barcode": {
+    "$numberLong": "8901764012600"
+  },
+  " Name of The product": "Cola Cola 250ml",
+  "MRP": 20,
+  "QTY": 18,
+  "Ex Date": "22-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbf3"
+  },
+  "Barcode": {
+    "$numberLong": "8902080204588"
+  },
+  " Name of The product": "Mirinda 250ml",
+  "MRP": 20,
+  "QTY": 7,
+  "Ex Date": "08-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbf4"
+  },
+  "Barcode": {
+    "$numberLong": "8902080364889"
+  },
+  " Name of The product": "Mountain Dew 250ml",
+  "MRP": 20,
+  "QTY": 3,
+  "Ex Date": "26-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbf5"
+  },
+  "Barcode": {
+    "$numberLong": "8901764362606"
+  },
+  " Name of The product": "Minute maid pulpy orange",
+  "MRP": 35,
+  "QTY": 5,
+  "Ex Date": "09-05-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbf6"
+  },
+  "Barcode": {
+    "$numberLong": "8904089927326"
+  },
+  " Name of The product": "Heritage Strawberry milk",
+  "MRP": 30,
+  "QTY": 1,
+  "Ex Date": "10-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbf7"
+  },
+  "Barcode": {
+    "$numberLong": "8904083309123"
+  },
+  " Name of The product": "Milky mist lassi blueberry",
+  "MRP": 35,
+  "QTY": 17,
+  "Ex Date": "12-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbf8"
+  },
+  "Barcode": {
+    "$numberLong": "8904272600130"
+  },
+  " Name of The product": "Storia Badam shake",
+  "MRP": 40,
+  "QTY": 9,
+  "Ex Date": "11-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbf9"
+  },
+  "Barcode": {
+    "$numberLong": "8901764362309"
+  },
+  " Name of The product": "Minute maid pulpy orange",
+  "MRP": 90,
+  "QTY": 11,
+  "Ex Date": "11-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbfa"
+  },
+  "Barcode": {
+    "$numberLong": "8901207004421"
+  },
+  " Name of The product": "Real fruit Pomegrante",
+  "MRP": 130,
+  "QTY": 2,
+  "Ex Date": "11-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbfb"
+  },
+  "Barcode": {
+    "$numberLong": "8901207004414"
+  },
+  " Name of The product": "Real fruit litchi",
+  "MRP": 125,
+  "QTY": 4,
+  "Ex Date": "27-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbfc"
+  },
+  "Barcode": {
+    "$numberLong": "8901207004407"
+  },
+  " Name of The product": "Real fruit Guava",
+  "MRP": 120,
+  "QTY": 2,
+  "Ex Date": "20-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbfd"
+  },
+  "Barcode": {
+    "$numberLong": "8902080015265"
+  },
+  " Name of The product": "Tropicano Guava",
+  "MRP": 120,
+  "QTY": 1,
+  "Ex Date": "23-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbfe"
+  },
+  "Barcode": {
+    "$numberLong": "8901889004833"
+  },
+  " Name of The product": "Real fruit Mosambi",
+  "MRP": 130,
+  "QTY": 2,
+  "Ex Date": "09-01-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cbff"
+  },
+  "Barcode": {
+    "$numberLong": "4987176073143"
+  },
+  " Name of The product": "Head & Shoulders",
+  "MRP": 799,
+  "QTY": 2,
+  "Ex Date": "01-06-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc00"
+  },
+  "Barcode": {
+    "$numberLong": "4987176072856"
+  },
+  " Name of The product": "Head & Shoulders Cool Menthol",
+  "MRP": 799,
+  "QTY": 3,
+  "Ex Date": "01-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc01"
+  },
+  "Barcode": {
+    "$numberLong": "8901314505583"
+  },
+  " Name of The product": "Palmolive Liquid Anti-Dandruff",
+  "MRP": 125,
+  "QTY": 1,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc02"
+  },
+  "Barcode": {
+    "$numberLong": "4987176112460"
+  },
+  " Name of The product": "Head & Shoulders",
+  "MRP": 899,
+  "QTY": 1,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc03"
+  },
+  "Barcode": {
+    "$numberLong": "8901063362734"
+  },
+  " Name of The product": "Britannia Cake Gobbles Choco Chill",
+  "MRP": 39,
+  "QTY": 15,
+  "Ex Date": "17-06-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc04"
+  },
+  "Barcode": {
+    "$numberLong": "8901063362727"
+  },
+  " Name of The product": "Britannia Gobbles Butter Blast Cake",
+  "MRP": 33,
+  "QTY": 25,
+  "Ex Date": "20-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc05"
+  },
+  "Barcode": {
+    "$numberLong": "8901063362758"
+  },
+  " Name of The product": "Britannia Gobbles Orange Bites Cake",
+  "MRP": 41,
+  "QTY": 15,
+  "Ex Date": "21-06-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc06"
+  },
+  "Barcode": {
+    "$numberLong": "8901063365933"
+  },
+  " Name of The product": "Britannia Gobbles Fruit Fun Cake",
+  "MRP": 21,
+  "QTY": 30,
+  "Ex Date": "10-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc07"
+  },
+  "Barcode": {
+    "$numberLong": "8901058003079"
+  },
+  " Name of The product": "Maggi Pazzta Cheesy Tomato Twist",
+  "MRP": 13,
+  "QTY": 35,
+  "Ex Date": "01-06-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc08"
+  },
+  "Barcode": {
+    "$numberLong": "8901058003079"
+  },
+  " Name of The product": "Maggi Pazzta Cheesy Tomato Twist",
+  "MRP": 9,
+  "QTY": 35,
+  "Ex Date": "01-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc09"
+  },
+  "Barcode": {
+    "$numberLong": "8901058003079"
+  },
+  " Name of The product": "Maggi Pazzta Cheesy Tomato Twist",
+  "MRP": 2,
+  "QTY": 35,
+  "Ex Date": "01-09-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc0a"
+  },
+  "Barcode": {
+    "$numberLong": "8901058003079"
+  },
+  " Name of The product": "Maggi Pazzta Cheesy Tomato Twist",
+  "MRP": 17,
+  "QTY": 35,
+  "Ex Date": "01-10-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc0b"
+  },
+  "Barcode": {
+    "$numberLong": "8901030829055"
+  },
+  " Name of The product": "Men's Fair & Lovely",
+  "MRP": 90,
+  "QTY": 18,
+  "Ex Date": "01-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc0c"
+  },
+  "Barcode": {
+    "$numberLong": "8901526211067"
+  },
+  " Name of The product": "Garnier Men Acno Fight",
+  "MRP": 190,
+  "QTY": 4,
+  "Ex Date": "01-04-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc0d"
+  },
+  "Barcode": {
+    "$numberLong": "8901012189481"
+  },
+  " Name of The product": "Clean & Clear Pimple Clearing Face Wash",
+  "MRP": 140,
+  "QTY": 2,
+  "Ex Date": "01-05-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc0e"
+  },
+  "Barcode": {
+    "$numberLong": "8901725005955"
+  },
+  " Name of The product": "Yippee 6 in one pk",
+  "MRP": 84,
+  "QTY": 2,
+  "Ex Date": "19-04-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc0f"
+  },
+  "Barcode": {
+    "$numberLong": "8901725005955"
+  },
+  " Name of The product": "Yippee 6 in one pk",
+  "MRP": 84,
+  "QTY": 2,
+  "Ex Date": "14-05-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc10"
+  },
+  "Barcode": {
+    "$numberLong": "8901725005924"
+  },
+  " Name of The product": "Yippee 4 in one pk",
+  "MRP": 56,
+  "QTY": 11,
+  "Ex Date": "17-05-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc11"
+  },
+  "Barcode": {
+    "$numberLong": "8901036292767"
+  },
+  " Name of The product": "Continental Coffee",
+  "MRP": 100,
+  "QTY": 4,
+  "Ex Date": "01-08-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc12"
+  },
+  "Barcode": {
+    "$numberLong": "8901058003017"
+  },
+  " Name of The product": "Maggi PAZZTA Instant Masala Penne Pasta",
+  "MRP": 35,
+  "QTY": 9,
+  "Ex Date": "01-05-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc13"
+  },
+  "Barcode": {
+    "$numberLong": "8901030976964"
+  },
+  " Name of The product": "Horlicks 450gm pc",
+  "MRP": 299,
+  "QTY": 32,
+  "Ex Date": "16-04-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc14"
+  },
+  "Barcode": {
+    "$numberLong": "7622201766078"
+  },
+  " Name of The product": "Cadbury Bournvita Little Champs",
+  "MRP": 230,
+  "QTY": 1,
+  "Ex Date": "23-05-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc15"
+  },
+  "Barcode": {
+    "$numberLong": "8901068869293"
+  },
+  " Name of The product": "Nestle NESTEA Instant Iced Tea Lemon",
+  "MRP": 220,
+  "QTY": 1,
+  "Ex Date": "01-05-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc16"
+  },
+  "Barcode": {
+    "$numberLong": "8901014009183"
+  },
+  " Name of The product": "Nissin Cup Noodles Italiano",
+  "MRP": 50,
+  "QTY": 5,
+  "Ex Date": "30-06-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc17"
+  },
+  "Barcode": {
+    "$numberLong": "8901014012312"
+  },
+  " Name of The product": "Cup Noodles Tomato",
+  "MRP": 50,
+  "QTY": 6,
+  "Ex Date": "22-06-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc18"
+  },
+  "Barcode": {
+    "$numberLong": "8901014004935"
+  },
+  " Name of The product": "Cup Noodles Spiced Chicken",
+  "MRP": 55,
+  "QTY": 17,
+  "Ex Date": "06-03-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc19"
+  },
+  "Barcode": {
+    "$numberLong": "8901014012119"
+  },
+  " Name of The product": "Nissin Cup Noodles Rogan Josh",
+  "MRP": 50,
+  "QTY": 7,
+  "Ex Date": "13-07-2025"
+},
+{
+  "_id": {
+    "$oid": "68fcfc30c809251c9404cc1a"
+  }
+}]
